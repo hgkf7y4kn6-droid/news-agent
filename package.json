@@ -11,7 +11,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "fast-xml-parser": "^5.11.1"
+    "fast-xml-parser": "^5.12.1"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20260928.1",
